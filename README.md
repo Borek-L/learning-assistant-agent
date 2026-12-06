@@ -1,2 +1,2 @@
-# my-project-learn_assistant
+# learning-assistant-agent
 An assistant aim to help high student better learn.
